@@ -1,0 +1,295 @@
+* {
+    margin: 0;
+    padding: 0;
+    outline: 0;
+    box-sizing: border-box;
+
+
+
+
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+/* INICIO HEADER */
+.nav{
+    background-color: #181818;
+    height: 80px;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    position: sticky;
+    top: 0;
+    z-index: 999;
+}
+
+.nav-list{
+    display: flex;
+    align-items: center;
+    list-style: none;
+    margin-right: 30px;
+}
+
+.nav-list a{
+    text-decoration: none;
+    color: #DDD;
+    padding: 20px;
+}
+
+.nav-list a:hover{
+    color: #FFF;
+}
+/* FIM HEADER */
+
+/* INICIO MAIN */
+
+.main{
+    width: 100%;
+    height: calc(100vh - 80px);
+    background: black;
+    background-image: url(images/programador.png);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.main h1{
+    color: #ffffff;
+    font-size: 54px;
+    padding-left: 10%;
+
+}
+
+.main p{
+    font-size: 24px;
+    font-style: oblique;
+    color: #DDD;
+    margin-top: 10px;
+    margin-bottom: 30px;
+    padding-left: 10%;
+}
+
+.call-to-action{
+    cursor: pointer;
+    background: white;
+    border: 0;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+    margin-left: 10%;
+}
+
+.call-to-action:hover{
+    transform: scale(1.1);
+}
+
+.main a{
+    text-decoration: none;
+    color: #181818;
+}
+
+/* FIM MAIN */
+
+/* INICIO ABOUT */
+
+.about{
+    background-color: #ffffff;
+    width: 100%;
+    padding-left: 10%;
+    padding-right: 10%;
+    padding-top: 80px;
+    padding-bottom: 80px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.about div{
+    max-width: 50%;
+    padding-right: 45px;
+}
+
+.about div h2{
+    font-size: 40px;
+}
+
+.about div p{
+    margin-top: 20px;
+}
+
+.about img{
+    max-width: 450px;
+    border-radius: 8px;
+}
+
+/* INICIO PROJECTS */
+
+.projects{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 80px 0;
+}
+
+.projects h2{
+    font-size: 32px;
+}
+
+.projects p{
+    padding-top: 8px;
+    padding-bottom: 10px;
+
+}
+
+.project-list{
+    
+    display: flex;
+    width: 100%;
+    margin: 0.5%;
+    justify-content: center;
+    align-items: center;
+}
+
+.project-list img{
+    width: 22%;
+    margin-left: 0.5%;
+    margin-right: 0.5%;
+    opacity: 0.8;
+    transition: 0.9s;
+
+}
+
+.project-list img:hover{
+    opacity: 1;
+    transform: scale(0.98);
+}
+
+.call-to-action-2{
+    border: 0;
+    background-color: #181818;
+    padding: 10px 28px;
+    margin-top: 10%;
+    font-size: 18px;
+    color: #FFFFFF;
+    border-radius: 3px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.action{
+    text-decoration: none;
+    transition: 0.5s;
+}
+
+.action:hover{
+    transform: scale(1.1);
+}
+
+/* FIM PROJECTS */
+
+
+footer h3{
+    font-size: 15px;
+    color: white;
+    margin-right: 15px;
+}
+
+footer p{
+    color: #DDD;
+    font-style: italic;
+    font-size: 12px;
+}
+
+footer{
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    width: 100%;
+    background-color: #181818;
+    padding: 24px;
+}
+
+footer a{
+    text-decoration: none;
+}
+
+.action2 h3{
+    color: #cccccc;
+    transition: 0.5s;
+}
+  
+.action2 h3:hover{
+    color: #FFF;
+}
+
+/* FIM */ 
+
+/* RESPONSIVIDADE */
+
+@MEDIA (max-width:1050px) {
+/* INICIO MAIN*/
+ 
+.main h1{
+    font-size: 30px;
+}
+
+.about{
+    padding-top: 40px;
+    padding-left: 0;
+    padding-right: 0;
+    padding-bottom: 0;
+    flex-direction: column;
+    background-size: cover;
+    
+}
+
+.about img{
+    width: 70%;
+}
+
+.about div{
+    padding: 0;
+    margin: 0;
+    max-width: 80%;
+}
+
+.about div h2{
+    padding: 0;
+    font-size: 30px;
+    margin: 0;
+}
+
+.about p{
+    padding: 0;
+    margin-left: 0;
+    font-size: 15px;
+    margin-bottom: 15%;
+    
+}
+
+.project-list{
+    margin-top: 15px;
+    margin-bottom: 10px;
+    width: 125%;
+}
+
+.call-to-action-2{
+    margin-bottom: 0;
+}
+
+.projects{
+    padding-top: 40px;
+    padding-bottom: 30px;
+}
+}
